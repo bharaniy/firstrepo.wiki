@@ -26,6 +26,7 @@ Header component:
 
 Routing:
 
+From the header component, routing is made to navigate to weather or forecast components.
 ![Routing](https://github.com/Nagu34/C5551_lab_assignments/blob/master/Lab-2/Documentation/routing.PNG)
 
 In Weather Component, the climate of a city can be checked by giving the city name as the input. An API call will be made to Openweathermap to get the weather information.
