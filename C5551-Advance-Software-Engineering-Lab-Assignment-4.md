@@ -7,6 +7,7 @@ Table of Contents:
 * Introduction
 * Tabs
 * Output
+* Unit Testing
 
 ## Introduction :
 The aim is to create an ionic application where a user can register, login and search for top 10 tweets of a specify hashtag and perform sentiment analysis on those tweets. The url of the twitter page is given as the input.
@@ -42,3 +43,8 @@ Upon clicking on Analysis button, sentiment analysis is performed on the top 10 
 ![](https://github.com/bharaniy/firstrepo/blob/master/Tutorial-4/Documentation/tweets1.PNG)
 
 ![](https://github.com/bharaniy/firstrepo/blob/master/Tutorial-4/Documentation/analysis.PNG)
+
+## Unit testing
+
+![](https://github.com/bharaniy/firstrepo/blob/master/Tutorial-4/Documentation/testcase.PNG)
+![](https://github.com/bharaniy/firstrepo/blob/master/Tutorial-4/Documentation/testcase1.PNG)
